@@ -1,0 +1,55 @@
+/* Navbar.css — Safe Test Version */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  background: #0077ff;
+  color: white;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.navbar-links li {
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.navbar-links li:hover {
+  color: #ffeb3b;
+}
+
+.btn {
+  border: none;
+  background: #ffffff22;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #ffffff44;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.user-avatar {
+  background: white;
+  color: #0077ff;
+  font-weight: bold;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

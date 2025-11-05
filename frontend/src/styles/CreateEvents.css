@@ -1,0 +1,46 @@
+.create-event-container {
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.create-event-container h2 {
+  color: #4e54c8;
+  margin-bottom: 20px;
+}
+
+.create-event-form input,
+.create-event-form textarea {
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.create-btn {
+  width: 100%;
+  background: #4e54c8;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.create-btn:hover {
+  background: #373b9e;
+}
+
+.create-message {
+  margin-top: 12px;
+  color: #333;
+  font-weight: 500;
+}

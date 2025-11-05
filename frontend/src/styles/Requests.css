@@ -1,0 +1,85 @@
+.requests-container {
+  background-color: #f5f7fb;
+  min-height: 100vh;
+  padding: 30px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.requests-title {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 25px;
+  font-size: 28px;
+}
+
+.requests-message {
+  text-align: center;
+  color: green;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+.requests-section {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 25px;
+}
+
+.requests-section h3 {
+  margin-bottom: 15px;
+  color: #34495e;
+}
+
+.requests-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.request-card {
+  background: #ecf0f1;
+  padding: 15px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+.request-card:hover {
+  background: #dfe6e9;
+  transform: translateY(-2px);
+}
+
+.request-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.accept-btn,
+.reject-btn {
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.accept-btn {
+  background: #27ae60;
+}
+
+.accept-btn:hover {
+  background: #219150;
+}
+
+.reject-btn {
+  background: #e74c3c;
+}
+
+.reject-btn:hover {
+  background: #c0392b;
+}
